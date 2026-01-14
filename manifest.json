@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube MP4 Helper",
+  "version": "1.0",
+  "description": "Download YouTube videos as MP4 with one click",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Download MP4"
+  },
+  "host_permissions": [
+    "https://*.rapidapi.com/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self' https://*.rapidapi.com"
+  }
+}
